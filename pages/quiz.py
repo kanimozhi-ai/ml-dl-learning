@@ -27,12 +27,20 @@ QUESTIONS = [
     {"topic":"Data Preprocessing","q":"Missing values should be handled:","options":["Before useful model training","Only after deployment","Never","By renaming files"],"answer":0,"explanation":"Handling missing values before training helps prevent invalid or biased results."},
     {"topic":"Data Preprocessing","q":"Feature scaling is useful for:","options":["Distance-based algorithms","Changing image format","Deleting the target","Creating a README"],"answer":0,"explanation":"Scaling keeps features on comparable ranges for methods based on distance or gradients."},
     {"topic":"Data Preprocessing","q":"Duplicate records should generally be:","options":["Reviewed and possibly removed","Always deployed","Converted to targets","Ignored without checking"],"answer":0,"explanation":"Duplicates can distort statistics and training depending on their meaning."},
+    {"topic":"Deep Learning Fundamentals","q":"Deep Learning is best described as:","options":["A branch of ML using multilayer neural networks","A database format","A type of clustering only","A replacement for data evaluation"],"answer":0,"explanation":"Deep Learning is a branch of Machine Learning based on neural networks with multiple layers."},
+    {"topic":"Deep Learning Fundamentals","q":"Why do neural networks use nonlinear activation functions?","options":["To let stacked layers learn nonlinear patterns","To remove the need for data","To guarantee perfect accuracy","To sort training examples"],"answer":0,"explanation":"Without nonlinear activations, stacked layers collapse to a linear transformation."},
+    {"topic":"Deep Learning Fundamentals","q":"What does backpropagation calculate?","options":["Gradients of the loss with respect to parameters","The final test score only","The number of dataset columns","A new set of labels"],"answer":0,"explanation":"Backpropagation computes gradients that an optimizer can use to update network parameters."},
+    {"topic":"Deep Learning Fundamentals","q":"One epoch is:","options":["One pass through the training dataset","One hidden layer","One prediction","One validation metric"],"answer":0,"explanation":"An epoch is one complete pass through the training data."},
+    {"topic":"Deep Learning Fundamentals","q":"Which data should be reserved for final evaluation after model development?","options":["The test set","The training set only","The same validation set used for every decision","No data is needed"],"answer":0,"explanation":"A separate test set estimates final performance after model choices are complete."},
+    {"topic":"Deep Learning Architectures","q":"Which architecture is commonly designed to process image grids with shared local filters?","options":["CNN","Basic linear regression","Q-learning","K-Means"],"answer":0,"explanation":"Convolutional neural networks use filters across local regions of an image."},
+    {"topic":"Deep Learning Architectures","q":"What is a key idea in Transformer models?","options":["Attention relates information across sequence elements","They only use decision-tree splits","They require no training data","They always produce correct output"],"answer":0,"explanation":"Attention lets a Transformer combine contextual information across tokens or other elements."},
+    {"topic":"Deep Learning Architectures","q":"An autoencoder is trained to commonly do what?","options":["Reconstruct its input through a learned representation","Maximize a classification margin","Group data using K-Means","Select an action from rewards"],"answer":0,"explanation":"An autoencoder learns an encoded representation used to reconstruct its input."},
 ]
 
 
 def render():
     st.title("Quiz & Assessment")
-    st.caption(f"{len(QUESTIONS)} questions · Fundamentals, algorithms, evaluation, and data preparation")
+    st.caption(f"{len(QUESTIONS)} questions · ML, deep learning, algorithms, evaluation, and data preparation")
     st.write("Choose an answer for each question. Nothing is selected for you by default.")
     if "quiz_submitted" not in st.session_state:
         st.session_state.quiz_submitted = False
