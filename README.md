@@ -1,4 +1,4 @@
-# Machine Learning & Deep Learning Learning Hub
+# Machine Learning Learning Hub
 
 A beginner-friendly interactive application for undergraduate students to learn Machine Learning and Deep Learning concepts, explore algorithms and neural-network architectures, and practice basic experiments.
 

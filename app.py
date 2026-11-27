@@ -1,7 +1,7 @@
 import streamlit as st
 from pathlib import Path
 
-st.set_page_config(page_title="Machine Learning & Deep Learning Hub", page_icon="🧠", layout="wide")
+st.set_page_config(page_title="Machine Learning Hub", page_icon="🧠", layout="wide")
 
 css_path = Path(__file__).parent / "assets" / "style.css"
 if css_path.exists():
@@ -10,7 +10,7 @@ if css_path.exists():
 if "page" not in st.session_state:
     st.session_state.page = "Home"
 
-st.sidebar.title("🧠 ML & DL Learning Hub")
+st.sidebar.title("🧠 ML Learning Hub")
 st.sidebar.caption("Learn • Practice • Assess")
 
 pages = [
@@ -62,7 +62,7 @@ def navigate_to(page):
 
 if st.session_state.page == "Home":
     st.markdown(
-        '<div class="home-hero"><h1>Machine Learning &amp; Deep Learning Hub</h1>'
+        '<div class="home-hero"><h1>Machine Learning Hub</h1>'
         '<p><b>Welcome, students!</b> Build foundations in machine learning and deep learning, '
         'explore how models work, and practice with interactive demos and real datasets.</p></div>',
         unsafe_allow_html=True,
